@@ -1,0 +1,39 @@
+{
+  "name": "clawhunt-2356-transcript-sync",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "IP content assistant workbench: transcript proofreading editor with waveform-synced playback",
+  "scripts": {
+    "dev": "vite --port 5199 --strictPort",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --port 5199 --strictPort",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "mock:data": "node scripts/generate-mock.mjs",
+    "mock:audio": "node scripts/generate-audio.mjs",
+    "e2e:fps": "node e2e/fps.mjs",
+    "e2e:sync": "node e2e/sync-demo.mjs",
+    "e2e:expired": "node e2e/expired-shot.mjs"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-router-dom": "6.26.2",
+    "tdesign-react": "1.10.3",
+    "wavesurfer.js": "7.8.11"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "6.5.0",
+    "@testing-library/react": "16.0.1",
+    "@testing-library/user-event": "14.5.2",
+    "@types/react": "18.3.11",
+    "@types/react-dom": "18.3.0",
+    "@vitejs/plugin-react": "4.3.2",
+    "jsdom": "25.0.1",
+    "playwright-core": "1.65.2",
+    "typescript": "5.6.3",
+    "vite": "5.4.8",
+    "vitest": "2.1.3"
+  }
+}

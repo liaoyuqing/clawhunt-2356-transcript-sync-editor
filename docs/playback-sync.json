@@ -1,0 +1,47 @@
+{
+  "measuredAt": "2026-12-08T02:10:41.341Z",
+  "initial": {
+    "activeIndex": 0,
+    "total": 800
+  },
+  "jumped": {
+    "activeIndex": 20,
+    "currentTimeMs": 92456,
+    "targetLabel": "01:32",
+    "expectedMs": 92000
+  },
+  "playing": {
+    "activeIndex": 21,
+    "scrollBeforePlay": 2052,
+    "scrollTop": 2053,
+    "expectedCenteredTop": 2053,
+    "clockText": "01:39 / 60:00",
+    "activeRowVisible": true,
+    "activeRowText": "01:37#22林澈周岚郑一鸣对，去年我们统计过，九十多个的合作是这样促成的。拆"
+  },
+  "follow": {
+    "chipShown": true,
+    "chipText": "手动滚动，暂停跟随 5s恢复",
+    "chipAfter5s": false
+  },
+  "keyboard": {
+    "spacePlaying": false,
+    "altActiveFrom": 23,
+    "altActiveTo": 24
+  },
+  "checks": {
+    "clickJumped": true,
+    "playStarted": true,
+    "highlightAdvanced": true,
+    "autoScrolled": true,
+    "autoScrollCentered": true,
+    "activeRowVisible": true,
+    "followChipShown": true,
+    "followResumedAfter5s": true,
+    "spaceToggledPause": true,
+    "altDownMoved": true
+  },
+  "passed": true,
+  "video": "docs/playback-sync.webm",
+  "errors": []
+}

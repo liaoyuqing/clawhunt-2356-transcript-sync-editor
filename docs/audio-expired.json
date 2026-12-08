@@ -1,0 +1,13 @@
+{
+  "measuredAt": "2026-12-08T02:10:48.718Z",
+  "notice": "原始录音已按保留期删除",
+  "description": "保留期到期后录音不再提供播放与下载，删除时间 2026-12-02。转写稿仍可编辑、 拆分与保存，音频同步功能不可用。",
+  "playDisabled": true,
+  "waveformAbsent": true,
+  "grayscalePlaceholder": true,
+  "backgroundColor": "rgb(246, 247, 249)",
+  "borderStyle": "dashed",
+  "editableSegments": 11,
+  "audioExpiredState": true,
+  "passed": true
+}

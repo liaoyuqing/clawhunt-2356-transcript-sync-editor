@@ -1,0 +1,32 @@
+{
+  "healthz": {
+    "status": "ok"
+  },
+  "get": {
+    "version": 7,
+    "segments": 800,
+    "speakers": 3,
+    "audio_expired": false
+  },
+  "stale_put": {
+    "status": 409,
+    "detail": {
+      "code": "transcript_version_conflict",
+      "current_version": 7,
+      "message": "转写稿已被他人修改，请重新加载后再编辑"
+    }
+  },
+  "save": {
+    "status": 200,
+    "version": 8
+  },
+  "reload": {
+    "version": 8,
+    "persisted": true
+  },
+  "expired_project": {
+    "retention_expired": true,
+    "deleted_at": "2026-12-02T08:00:00+08:00",
+    "segments": 800
+  }
+}

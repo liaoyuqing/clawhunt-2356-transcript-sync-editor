@@ -1,0 +1,17 @@
+{
+  "measuredAt": "2026-12-08T02:06:07.249Z",
+  "threshold": 50,
+  "segments": 800,
+  "durationMs": 6012,
+  "frames": 813,
+  "avgFps": 135.2,
+  "minWindowFps": 119.3,
+  "p95FrameMs": 12.2,
+  "slowFramesOver20ms": 4,
+  "longTasks": 0,
+  "maxLongTaskMs": 0,
+  "maxMountedRows": 18,
+  "hudFps": "158.1",
+  "scrollTop": 48780,
+  "errors": []
+}
